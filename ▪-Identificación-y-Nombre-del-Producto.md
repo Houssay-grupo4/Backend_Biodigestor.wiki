@@ -1,1 +1,0 @@
-### El producto a desarrollar se denomina Biodigestor 360.

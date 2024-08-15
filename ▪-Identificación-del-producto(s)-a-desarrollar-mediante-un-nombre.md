@@ -1,1 +1,0 @@
-El producto a desarrollar es un Sistema de Gestión y Automatización de Biodigestor, denominado Biodigestor 360. Este sistema será responsable de controlar y monitorizar un biodigestor, proporcionando una interfaz de usuario interactiva y automatizando funciones clave para optimizar la producción de biogás y gestionar los datos operativos.

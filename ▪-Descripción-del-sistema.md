@@ -1,0 +1,1 @@
+El Biodigestor 360 es un sistema de software diseñado para la automatización y gestión eficiente de un biodigestor. Su objetivo principal es optimizar el proceso de digestión anaeróbica, que convierte desechos orgánicos en biogás, mediante la integración de tecnología avanzada y soluciones de software.
